@@ -271,7 +271,7 @@
  <div class="card"><h2>កត់ត្រាការលក់</h2>
  ${seg('size', Object.entries(SZ).map(([k, v]) => [k, v.split(' ')[0]]).concat([['N', 'គ្មាននំ']]), d.size)}
  <div class="row sp" style="margin-top:10px"><span>ចំនួន</span><div class="row"><button data-a="qty" data-v="-1">−</button><input type="number" min="1" id="qty" value="${d.qty}" data-i="qty" style="width:70px;text-align:center"><button data-a="qty" data-v="1">+</button></div></div>
- <div style="margin-top:10px">${seg('mode', [['auto', 'ស្វ័យប្រវត្តិ'], ['manual', 'ដោយដៃ']], d.mode)}</div>
+ <div style="margin-top:10px">${seg('mode', [['auto', 'ស្វ័យប្រវត្តិ'], ['manual', 'កម្មង់']], d.mode)}</div>
  ${d.mode === 'manual' ? `<div class="row sp" style="margin-top:10px"><span>តម្លៃក្នុង១នំ ($)</span><input type="number" step="0.01" min="0" id="man" value="${esc(d.manual)}" data-i="manual" placeholder="${(base() + topSum()).toFixed(2)}"></div>` : ''}
  <h2 style="margin-top:12px">គ្រឿងតុបតែង</h2>${tops}
  <div class="row sp" style="margin:12px 0"><span class="mut">តម្លៃ១នំ: <b id="un">${money(unit())}</b></span><span>សរុប <b class="big" id="tot">${money(total())}</b></span></div>

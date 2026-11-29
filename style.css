@@ -42,7 +42,7 @@
 } */
       
 
-        :root[data-theme="dark"] {
+        /* :root[data-theme="dark"] {
             --bg: #1d1217;
             --card: #2a1b22;
             --tx: #fbe9ef;
@@ -52,7 +52,7 @@
             --bd: #45303a;
             --chip: #3a252e;
             --on: #1d1217
-        }
+        } */
 
         html {
             scroll-padding-top: env(safe-area-inset-top, 0px)

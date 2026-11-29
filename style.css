@@ -26,7 +26,7 @@
                 --on: #1d1217
             }
         } */
-             @media (prefers-color-scheme:dark) {
+             /* @media (prefers-color-scheme:dark) {
             :root:not([data-theme="light"]) {
         --bg: #2d6663;
         --card: #d3d7b3;
@@ -39,7 +39,7 @@
         --on: #80e364;
     
     }
-}
+} */
       
 
         :root[data-theme="dark"] {
